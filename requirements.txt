@@ -1,0 +1,10 @@
+fastapi[standard]
+uvicorn[standard]
+alembic
+psycopg2
+psycopg
+psycopg[binary]
+pydantic
+pydantic-settings[standard]
+python-dotenv
+sqlalchemy
